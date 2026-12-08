@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08 05:21:44",
-  "generated_at": 1796707304.54502,
+  "generated": "2026-12-08 17:05:13",
+  "generated_at": 1796749513.2950795,
   "account_size": 100000.0,
   "tickets": [],
   "probe": [],
@@ -12,140 +12,22 @@
   "consistency": {
     "ok": true,
     "enabled": true,
-    "events_scanned": 348,
+    "events_scanned": 349,
     "rejected": {
       "bracket has legs we cannot price (fail closed)": 81,
       "not a ladder: duplicate deadlines left too few rungs": 10,
-      "not a ladder: fewer than two live, quoted legs": 93,
-      "not a ladder: group labels are not thresholds or deadlines": 74,
-      "ladder pair too illiquid to fill": 129,
-      "ladder inversion smaller than the spread": 9,
+      "not a ladder: fewer than two live, quoted legs": 91,
+      "not a ladder: group labels are not thresholds or deadlines": 76,
+      "ladder pair too illiquid to fill": 135,
+      "ladder inversion smaller than the spread": 8,
       "bracket has too many legs to place by hand": 1,
       "not a ladder: numeric group spans different end dates": 2,
+      "bracket underround smaller than the spread": 2,
       "bracket leg too illiquid to fill": 2,
       "dominance gap smaller than the spread": 1
     },
     "notes": [],
-    "violations": [
-      {
-        "family": "bracket",
-        "event_slug": "which-millennium-prize-problem-will-ai-solve-next",
-        "constraint": "6 mutually exclusive outcomes offer at 0.9370 total, but exactly one of them pays 1.00",
-        "edge_c": 6.3,
-        "actions": [
-          "BUY YES  Birch and Swinnerton-Dyer  @ 0.114",
-          "BUY YES  Hodge Conjecture  @ 0.131",
-          "BUY YES  P versus NP  @ 0.116",
-          "BUY YES  Riemann Hypothesis  @ 0.340",
-          "BUY YES  Yang-Mills  @ 0.130",
-          "BUY YES  No solution by Dec 31, 2027  @ 0.106"
-        ],
-        "warnings": [
-          "requires filling all 6 legs - confirm the event page lists exactly 6 outcomes before trusting the sum"
-        ],
-        "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
-        "legs": [
-          {
-            "question": "AI lab announces Birch and Swinnerton-Dyer solution next?",
-            "name": "Birch and Swinnerton-Dyer",
-            "bid": 0.085,
-            "ask": 0.114,
-            "liquidity": 8079.4854,
-            "end_iso": "2028-01-01T04:59:00Z",
-            "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next"
-          },
-          {
-            "question": "AI lab announces Hodge Conjecture solution next?",
-            "name": "Hodge Conjecture",
-            "bid": 0.093,
-            "ask": 0.131,
-            "liquidity": 6509.63036,
-            "end_iso": "2028-01-01T04:59:00Z",
-            "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next"
-          },
-          {
-            "question": "AI lab announces P vs NP solution next?",
-            "name": "P versus NP",
-            "bid": 0.061,
-            "ask": 0.116,
-            "liquidity": 8648.93585,
-            "end_iso": "2028-01-01T04:59:00Z",
-            "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next"
-          },
-          {
-            "question": "AI lab announces Riemann Hypothesis solution next?",
-            "name": "Riemann Hypothesis",
-            "bid": 0.309,
-            "ask": 0.34,
-            "liquidity": 8983.94524,
-            "end_iso": "2028-01-01T04:59:00Z",
-            "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next"
-          },
-          {
-            "question": "AI lab announces Yang-Mills solution next?",
-            "name": "Yang-Mills",
-            "bid": 0.097,
-            "ask": 0.13,
-            "liquidity": 6884.42814,
-            "end_iso": "2028-01-01T04:59:00Z",
-            "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next"
-          },
-          {
-            "question": "No AI lab announces a solution by Dec 31, 2027?",
-            "name": "No solution by Dec 31, 2027",
-            "bid": 0.091,
-            "ask": 0.106,
-            "liquidity": 11270.32679,
-            "end_iso": "2028-01-01T04:59:00Z",
-            "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next"
-          }
-        ]
-      },
-      {
-        "family": "bracket",
-        "event_slug": "lal-ray-bil-2026-10-10",
-        "constraint": "3 mutually exclusive outcomes offer at 0.9800 total, but exactly one of them pays 1.00",
-        "edge_c": 2.0,
-        "actions": [
-          "BUY YES  Rayo Vallecano de Madrid  @ 0.260",
-          "BUY YES  Draw (Rayo Vallecano de Madrid vs. Athletic Club)  @ 0.300",
-          "BUY YES  Athletic Club  @ 0.420"
-        ],
-        "warnings": [
-          "requires filling all 3 legs - confirm the event page lists exactly 3 outcomes before trusting the sum"
-        ],
-        "url": "https://polymarket.com/event/lal-ray-bil-2026-10-10",
-        "legs": [
-          {
-            "question": "Will Rayo Vallecano de Madrid win on 2026-10-10?",
-            "name": "Rayo Vallecano de Madrid",
-            "bid": 0.25,
-            "ask": 0.26,
-            "liquidity": 12634.6275,
-            "end_iso": "2026-12-09T19:00:00Z",
-            "url": "https://polymarket.com/event/lal-ray-bil-2026-10-10"
-          },
-          {
-            "question": "Will Rayo Vallecano de Madrid vs. Athletic Club end in a draw?",
-            "name": "Draw (Rayo Vallecano de Madrid vs. Athletic Club)",
-            "bid": 0.29,
-            "ask": 0.3,
-            "liquidity": 11533.9542,
-            "end_iso": "2026-12-09T19:00:00Z",
-            "url": "https://polymarket.com/event/lal-ray-bil-2026-10-10"
-          },
-          {
-            "question": "Will Athletic Club win on 2026-10-10?",
-            "name": "Athletic Club",
-            "bid": 0.41,
-            "ask": 0.42,
-            "liquidity": 27371.8541,
-            "end_iso": "2026-12-09T19:00:00Z",
-            "url": "https://polymarket.com/event/lal-ray-bil-2026-10-10"
-          }
-        ]
-      }
-    ]
+    "violations": []
   },
   "macro": {
     "ok": true,
@@ -160,9 +42,9 @@
         "ref_month": "2026-11",
         "url": "https://polymarket.com/event/core-cpi-mom-november-2026",
         "nowcast_pp": 0.21114452794251,
-        "nowcast_as_of": "2026-12-07 00:00",
+        "nowcast_as_of": "2026-12-08 00:00",
         "sigma": 0.16,
-        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.072pp (x2.23). The per-bracket gaps below are mostly this one effect, not 7 separate edges.",
+        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.073pp (x2.19). The per-bracket gaps below are mostly this one effect, not 7 separate edges.",
         "rows": [
           {
             "label": "\u22640.1%",
@@ -180,16 +62,16 @@
           },
           {
             "label": "0.3%",
-            "market_prob": 0.37,
+            "market_prob": 0.365,
             "model_prob": 0.2113,
-            "gap_c": -15.87,
+            "gap_c": -15.37,
             "suspect": false
           },
           {
             "label": "0.4%",
-            "market_prob": 0.075,
+            "market_prob": 0.07,
             "model_prob": 0.125,
-            "gap_c": 5.0,
+            "gap_c": 5.5,
             "suspect": false
           },
           {
@@ -201,9 +83,9 @@
           },
           {
             "label": "0.6%",
-            "market_prob": 0.002,
+            "market_prob": 0.004,
             "model_prob": 0.014,
-            "gap_c": 1.2,
+            "gap_c": 1.0,
             "suspect": false
           },
           {
@@ -223,15 +105,15 @@
         "ref_month": "2026-11",
         "url": "https://polymarket.com/event/core-cpi-yoy-november-2026",
         "nowcast_pp": 2.87325045473827,
-        "nowcast_as_of": "2026-12-07 00:00",
+        "nowcast_as_of": "2026-12-08 00:00",
         "sigma": 0.16,
-        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.093pp (x1.72). The per-bracket gaps below are mostly this one effect, not 10 separate edges.",
+        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.094pp (x1.70). The per-bracket gaps below are mostly this one effect, not 10 separate edges.",
         "rows": [
           {
             "label": "\u22642.3%",
-            "market_prob": 0.0005,
+            "market_prob": 0.001,
             "model_prob": 0.0005,
-            "gap_c": 0.0,
+            "gap_c": -0.05,
             "suspect": false
           },
           {
@@ -243,30 +125,30 @@
           },
           {
             "label": "2.5%",
-            "market_prob": 0.0015,
+            "market_prob": 0.001,
             "model_prob": 0.0176,
-            "gap_c": 1.61,
+            "gap_c": 1.66,
             "suspect": false
           },
           {
             "label": "2.6%",
-            "market_prob": 0.0055,
+            "market_prob": 0.0065,
             "model_prob": 0.0598,
-            "gap_c": 5.43,
+            "gap_c": 5.33,
             "suspect": false
           },
           {
             "label": "2.7%",
-            "market_prob": 0.067,
+            "market_prob": 0.0675,
             "model_prob": 0.1391,
-            "gap_c": 7.21,
+            "gap_c": 7.16,
             "suspect": false
           },
           {
             "label": "2.8%",
-            "market_prob": 0.245,
+            "market_prob": 0.27,
             "model_prob": 0.2217,
-            "gap_c": -2.33,
+            "gap_c": -4.83,
             "suspect": false
           },
           {
@@ -278,23 +160,23 @@
           },
           {
             "label": "3.0%",
-            "market_prob": 0.24,
+            "market_prob": 0.23,
             "model_prob": 0.1811,
-            "gap_c": -5.89,
+            "gap_c": -4.89,
             "suspect": false
           },
           {
             "label": "3.1%",
-            "market_prob": 0.0085,
+            "market_prob": 0.0155,
             "model_prob": 0.0928,
-            "gap_c": 8.43,
+            "gap_c": 7.73,
             "suspect": false
           },
           {
             "label": "\u22653.2%",
-            "market_prob": 0.007,
+            "market_prob": 0.0065,
             "model_prob": 0.0418,
-            "gap_c": 3.48,
+            "gap_c": 3.53,
             "suspect": false
           }
         ]
@@ -307,22 +189,22 @@
         "ref_month": "2026-11",
         "url": "https://polymarket.com/event/november-inflation-us-monthly",
         "nowcast_pp": -0.0618856350143742,
-        "nowcast_as_of": "2026-12-07 00:00",
+        "nowcast_as_of": "2026-12-08 00:00",
         "sigma": 0.16,
-        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.090pp (x1.77). The per-bracket gaps below are mostly this one effect, not 10 separate edges.",
+        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.088pp (x1.81). The per-bracket gaps below are mostly this one effect, not 10 separate edges.",
         "rows": [
           {
             "label": "\u2264-0.3%",
-            "market_prob": 0.032,
+            "market_prob": 0.0645,
             "model_prob": 0.1199,
-            "gap_c": 8.79,
+            "gap_c": 5.54,
             "suspect": false
           },
           {
             "label": "-0.2%",
-            "market_prob": 0.285,
+            "market_prob": 0.29,
             "model_prob": 0.1711,
-            "gap_c": -11.39,
+            "gap_c": -11.89,
             "suspect": false
           },
           {
@@ -334,16 +216,16 @@
           },
           {
             "label": "0.0%",
-            "market_prob": 0.255,
+            "market_prob": 0.24,
             "model_prob": 0.2282,
-            "gap_c": -2.68,
+            "gap_c": -1.18,
             "suspect": false
           },
           {
             "label": "0.1%",
-            "market_prob": 0.035,
+            "market_prob": 0.0275,
             "model_prob": 0.1495,
-            "gap_c": 11.45,
+            "gap_c": 12.2,
             "suspect": false
           },
           {
@@ -355,9 +237,9 @@
           },
           {
             "label": "0.3%",
-            "market_prob": 0.0025,
+            "market_prob": 0.0015,
             "model_prob": 0.0206,
-            "gap_c": 1.81,
+            "gap_c": 1.91,
             "suspect": false
           },
           {
@@ -391,36 +273,36 @@
         "ref_month": "2026-11",
         "url": "https://polymarket.com/event/november-inflation-us-annual",
         "nowcast_pp": 3.73034805814565,
-        "nowcast_as_of": "2026-12-07 00:00",
+        "nowcast_as_of": "2026-12-08 00:00",
         "sigma": 0.16,
-        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.094pp (x1.70). The per-bracket gaps below are mostly this one effect, not 12 separate edges.",
+        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.096pp (x1.67). The per-bracket gaps below are mostly this one effect, not 12 separate edges.",
         "rows": [
           {
             "label": "\u22643.3%",
-            "market_prob": 0.0075,
+            "market_prob": 0.008,
             "model_prob": 0.0087,
-            "gap_c": 0.12,
+            "gap_c": 0.07,
             "suspect": false
           },
           {
             "label": "3.4%",
-            "market_prob": 0.0125,
+            "market_prob": 0.013,
             "model_prob": 0.0311,
-            "gap_c": 1.86,
+            "gap_c": 1.81,
             "suspect": false
           },
           {
             "label": "3.5%",
-            "market_prob": 0.064,
+            "market_prob": 0.0725,
             "model_prob": 0.09,
-            "gap_c": 2.6,
+            "gap_c": 1.75,
             "suspect": false
           },
           {
             "label": "3.6%",
-            "market_prob": 0.32,
+            "market_prob": 0.295,
             "model_prob": 0.1779,
-            "gap_c": -14.21,
+            "gap_c": -11.71,
             "suspect": false
           },
           {
@@ -439,9 +321,9 @@
           },
           {
             "label": "3.9%",
-            "market_prob": 0.0155,
+            "market_prob": 0.016,
             "model_prob": 0.1424,
-            "gap_c": 12.69,
+            "gap_c": 12.64,
             "suspect": false
           },
           {
