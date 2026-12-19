@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18 21:49:38",
-  "generated_at": 1797630578.187367,
+  "generated": "2026-12-19 01:08:16",
+  "generated_at": 1797642496.5517302,
   "account_size": 100000.0,
   "tickets": [],
   "probe": [],
@@ -12,18 +12,17 @@
   "consistency": {
     "ok": true,
     "enabled": true,
-    "events_scanned": 348,
+    "events_scanned": 349,
     "rejected": {
-      "bracket has legs we cannot price (fail closed)": 72,
+      "bracket has legs we cannot price (fail closed)": 70,
       "not a ladder: duplicate deadlines left too few rungs": 10,
-      "not a ladder: group labels are not thresholds or deadlines": 87,
-      "not a ladder: fewer than two live, quoted legs": 92,
-      "ladder pair too illiquid to fill": 151,
-      "ladder inversion smaller than the spread": 7,
+      "not a ladder: group labels are not thresholds or deadlines": 83,
+      "not a ladder: fewer than two live, quoted legs": 91,
+      "ladder pair too illiquid to fill": 173,
+      "ladder inversion smaller than the spread": 6,
+      "not a ladder: a live leg carries no group label": 11,
       "not a ladder: numeric group spans different end dates": 2,
-      "bracket leg too illiquid to fill": 3,
-      "not a ladder: a live leg carries no group label": 1,
-      "bracket underround smaller than the spread": 1,
+      "bracket leg too illiquid to fill": 2,
       "dominance gap smaller than the spread": 1
     },
     "notes": [],
@@ -31,15 +30,15 @@
       {
         "family": "bracket",
         "event_slug": "what-will-openais-ipo-valuation-be",
-        "constraint": "8 mutually exclusive outcomes offer at 0.9450 total, but exactly one of them pays 1.00",
-        "edge_c": 5.5,
+        "constraint": "8 mutually exclusive outcomes offer at 0.9440 total, but exactly one of them pays 1.00",
+        "edge_c": 5.6,
         "actions": [
           "BUY YES  <$1T  @ 0.236",
           "BUY YES  $1.0T\u2013$1.25T  @ 0.238",
           "BUY YES  $1.25T\u2013$1.5T  @ 0.238",
-          "BUY YES  $1.5T\u2013$1.75T  @ 0.083",
+          "BUY YES  $1.5T\u2013$1.75T  @ 0.080",
           "BUY YES  $1.75T\u2013$2.0T  @ 0.062",
-          "BUY YES  $2.0T\u2013$2.25T  @ 0.031",
+          "BUY YES  $2.0T\u2013$2.25T  @ 0.033",
           "BUY YES  $2.25T\u2013$2.5T  @ 0.037",
           "BUY YES  $2.5T+  @ 0.020"
         ],
@@ -51,18 +50,18 @@
           {
             "question": "Will OpenAI's IPO valuation be less than $1T?",
             "name": "<$1T",
-            "bid": 0.198,
+            "bid": 0.211,
             "ask": 0.236,
-            "liquidity": 5363.53933,
+            "liquidity": 5443.5517,
             "end_iso": "2028-01-01T04:59:00Z",
             "url": "https://polymarket.com/event/what-will-openais-ipo-valuation-be"
           },
           {
             "question": "Will OpenAI's IPO valuation be between $1.0T and $1.25T?",
             "name": "$1.0T\u2013$1.25T",
-            "bid": 0.201,
+            "bid": 0.205,
             "ask": 0.238,
-            "liquidity": 10852.44889,
+            "liquidity": 10925.55503,
             "end_iso": "2027-07-01T00:00:00Z",
             "url": "https://polymarket.com/event/what-will-openais-ipo-valuation-be"
           },
@@ -71,16 +70,16 @@
             "name": "$1.25T\u2013$1.5T",
             "bid": 0.208,
             "ask": 0.238,
-            "liquidity": 9386.06145,
+            "liquidity": 11028.91864,
             "end_iso": "2028-01-01T04:59:00Z",
             "url": "https://polymarket.com/event/what-will-openais-ipo-valuation-be"
           },
           {
             "question": "Will OpenAI's IPO valuation be between $1.5T and $1.75T?",
             "name": "$1.5T\u2013$1.75T",
-            "bid": 0.076,
-            "ask": 0.083,
-            "liquidity": 8804.73301,
+            "bid": 0.073,
+            "ask": 0.08,
+            "liquidity": 13256.8177,
             "end_iso": "2028-01-01T04:59:00Z",
             "url": "https://polymarket.com/event/what-will-openais-ipo-valuation-be"
           },
@@ -89,7 +88,7 @@
             "name": "$1.75T\u2013$2.0T",
             "bid": 0.058,
             "ask": 0.062,
-            "liquidity": 18702.13723,
+            "liquidity": 26638.71939,
             "end_iso": "2028-01-01T04:59:00Z",
             "url": "https://polymarket.com/event/what-will-openais-ipo-valuation-be"
           },
@@ -97,8 +96,8 @@
             "question": "Will OpenAI's IPO valuation be between $2.0T and $2.25T?",
             "name": "$2.0T\u2013$2.25T",
             "bid": 0.017,
-            "ask": 0.031,
-            "liquidity": 6341.58467,
+            "ask": 0.033,
+            "liquidity": 7088.59321,
             "end_iso": "2028-01-01T04:59:00Z",
             "url": "https://polymarket.com/event/what-will-openais-ipo-valuation-be"
           },
@@ -107,7 +106,7 @@
             "name": "$2.25T\u2013$2.5T",
             "bid": 0.019,
             "ask": 0.037,
-            "liquidity": 18714.33876,
+            "liquidity": 36592.32593,
             "end_iso": "2028-01-01T04:59:00Z",
             "url": "https://polymarket.com/event/what-will-openais-ipo-valuation-be"
           },
@@ -116,7 +115,7 @@
             "name": "$2.5T+",
             "bid": 0.019,
             "ask": 0.02,
-            "liquidity": 8439.15818,
+            "liquidity": 10373.15746,
             "end_iso": "2028-01-01T04:59:00Z",
             "url": "https://polymarket.com/event/what-will-openais-ipo-valuation-be"
           }
@@ -125,16 +124,16 @@
       {
         "family": "bracket",
         "event_slug": "openai-ipo-closing-market-cap-554",
-        "constraint": "7 mutually exclusive outcomes offer at 0.9560 total, but exactly one of them pays 1.00",
-        "edge_c": 4.4,
+        "constraint": "7 mutually exclusive outcomes offer at 0.9660 total, but exactly one of them pays 1.00",
+        "edge_c": 3.4,
         "actions": [
           "BUY YES  <500B  @ 0.020",
           "BUY YES  500\u2013750B  @ 0.040",
-          "BUY YES  750B\u20131T  @ 0.057",
+          "BUY YES  750B\u20131T  @ 0.060",
           "BUY YES  1T\u20131.25T  @ 0.207",
           "BUY YES  1.25T\u20131.5T  @ 0.220",
           "BUY YES  1.5T+  @ 0.179",
-          "BUY YES  No IPO by December 31, 2027  @ 0.233"
+          "BUY YES  No IPO by December 31, 2027  @ 0.240"
         ],
         "warnings": [
           "requires filling all 7 legs - confirm the event page lists exactly 7 outcomes before trusting the sum"
@@ -146,7 +145,7 @@
             "name": "<500B",
             "bid": 0.018,
             "ask": 0.02,
-            "liquidity": 20674.498498004,
+            "liquidity": 28572.904308004,
             "end_iso": "2028-01-01T04:59:00Z",
             "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-554"
           },
@@ -155,16 +154,16 @@
             "name": "500\u2013750B",
             "bid": 0.028,
             "ask": 0.04,
-            "liquidity": 24659.95739,
+            "liquidity": 22892.9926,
             "end_iso": "2028-01-01T04:59:00Z",
             "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-554"
           },
           {
             "question": "Will OpenAI\u2019s market cap be between $750B and $1T at market close on IPO day by December 31, 2027?",
             "name": "750B\u20131T",
-            "bid": 0.054,
-            "ask": 0.057,
-            "liquidity": 25048.53502,
+            "bid": 0.055,
+            "ask": 0.06,
+            "liquidity": 33757.87001,
             "end_iso": "2028-01-01T04:59:00Z",
             "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-554"
           },
@@ -173,7 +172,7 @@
             "name": "1T\u20131.25T",
             "bid": 0.179,
             "ask": 0.207,
-            "liquidity": 37141.35036,
+            "liquidity": 33848.33714,
             "end_iso": "2028-01-01T04:59:00Z",
             "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-554"
           },
@@ -182,7 +181,7 @@
             "name": "1.25T\u20131.5T",
             "bid": 0.2,
             "ask": 0.22,
-            "liquidity": 17559.2779,
+            "liquidity": 27023.7367,
             "end_iso": "2028-01-01T04:59:00Z",
             "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-554"
           },
@@ -191,16 +190,16 @@
             "name": "1.5T+",
             "bid": 0.178,
             "ask": 0.179,
-            "liquidity": 44217.35896,
+            "liquidity": 45627.05097,
             "end_iso": "2028-01-01T04:59:00Z",
             "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-554"
           },
           {
             "question": "Will OpenAI not IPO by December 31, 2027?",
             "name": "No IPO by December 31, 2027",
-            "bid": 0.206,
-            "ask": 0.233,
-            "liquidity": 46475.660668605,
+            "bid": 0.217,
+            "ask": 0.24,
+            "liquidity": 51048.07398744,
             "end_iso": "2028-01-01T04:59:00Z",
             "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-554"
           }
@@ -223,41 +222,41 @@
         "nowcast_pp": 0.240733183865268,
         "nowcast_as_of": "2026-12-18 00:00",
         "sigma": 0.16,
-        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.086pp (x1.87). The per-bracket gaps below are mostly this one effect, not 7 separate edges.",
+        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.085pp (x1.88). The per-bracket gaps below are mostly this one effect, not 7 separate edges.",
         "rows": [
           {
             "label": "\u22640.0%",
-            "market_prob": 0.105,
+            "market_prob": 0.11,
             "model_prob": 0.1166,
-            "gap_c": 1.16,
+            "gap_c": 0.66,
             "suspect": false
           },
           {
             "label": "0.1%",
-            "market_prob": 0.255,
+            "market_prob": 0.24,
             "model_prob": 0.1687,
-            "gap_c": -8.63,
+            "gap_c": -7.13,
             "suspect": false
           },
           {
             "label": "0.2%",
-            "market_prob": 0.425,
+            "market_prob": 0.415,
             "model_prob": 0.2378,
-            "gap_c": -18.72,
+            "gap_c": -17.72,
             "suspect": false
           },
           {
             "label": "0.3%",
-            "market_prob": 0.195,
+            "market_prob": 0.225,
             "model_prob": 0.2296,
-            "gap_c": 3.46,
+            "gap_c": 0.46,
             "suspect": false
           },
           {
             "label": "0.4%",
-            "market_prob": 0.035,
+            "market_prob": 0.0295,
             "model_prob": 0.1519,
-            "gap_c": 11.69,
+            "gap_c": 12.24,
             "suspect": false
           },
           {
@@ -269,9 +268,9 @@
           },
           {
             "label": "0.6%+",
-            "market_prob": 0.0145,
+            "market_prob": 0.0135,
             "model_prob": 0.0266,
-            "gap_c": 1.21,
+            "gap_c": 1.31,
             "suspect": false
           }
         ]
@@ -286,48 +285,48 @@
         "nowcast_pp": 2.9264595913618,
         "nowcast_as_of": "2026-12-18 00:00",
         "sigma": 0.16,
-        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.101pp (x1.59). The per-bracket gaps below are mostly this one effect, not 10 separate edges.",
+        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.104pp (x1.54). The per-bracket gaps below are mostly this one effect, not 10 separate edges.",
         "rows": [
           {
             "label": "\u22642.4%",
-            "market_prob": 0.009,
+            "market_prob": 0.006,
             "model_prob": 0.0015,
-            "gap_c": -0.75,
+            "gap_c": -0.45,
             "suspect": false
           },
           {
             "label": "2.5%",
-            "market_prob": 0.005,
+            "market_prob": 0.0045,
             "model_prob": 0.0079,
-            "gap_c": 0.29,
+            "gap_c": 0.34,
             "suspect": false
           },
           {
             "label": "2.6%",
-            "market_prob": 0.006,
+            "market_prob": 0.0055,
             "model_prob": 0.0327,
-            "gap_c": 2.67,
+            "gap_c": 2.72,
             "suspect": false
           },
           {
             "label": "2.7%",
-            "market_prob": 0.1095,
+            "market_prob": 0.1115,
             "model_prob": 0.093,
-            "gap_c": -1.65,
+            "gap_c": -1.85,
             "suspect": false
           },
           {
             "label": "2.8%",
-            "market_prob": 0.3,
+            "market_prob": 0.295,
             "model_prob": 0.1813,
-            "gap_c": -11.87,
+            "gap_c": -11.37,
             "suspect": false
           },
           {
             "label": "2.9%",
-            "market_prob": 0.425,
+            "market_prob": 0.43,
             "model_prob": 0.2421,
-            "gap_c": -18.29,
+            "gap_c": -18.79,
             "suspect": false
           },
           {
@@ -346,16 +345,16 @@
           },
           {
             "label": "3.2%",
-            "market_prob": 0.012,
+            "market_prob": 0.0195,
             "model_prob": 0.0596,
-            "gap_c": 4.76,
+            "gap_c": 4.01,
             "suspect": false
           },
           {
             "label": "\u22653.3%",
-            "market_prob": 0.0085,
+            "market_prob": 0.006,
             "model_prob": 0.0216,
-            "gap_c": 1.31,
+            "gap_c": 1.56,
             "suspect": false
           }
         ]
@@ -370,13 +369,13 @@
         "nowcast_pp": 3.43707059988396,
         "nowcast_as_of": "2026-12-18 00:00",
         "sigma": 0.16,
-        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.113pp (x1.42). The per-bracket gaps below are mostly this one effect, not 12 separate edges.",
+        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.112pp (x1.42). The per-bracket gaps below are mostly this one effect, not 12 separate edges.",
         "rows": [
           {
             "label": "\u22643.2%",
-            "market_prob": 0.195,
+            "market_prob": 0.16,
             "model_prob": 0.1212,
-            "gap_c": -7.38,
+            "gap_c": -3.88,
             "suspect": false
           },
           {
@@ -395,9 +394,9 @@
           },
           {
             "label": "3.5%",
-            "market_prob": 0.075,
+            "market_prob": 0.085,
             "model_prob": 0.2276,
-            "gap_c": 15.26,
+            "gap_c": 14.26,
             "suspect": false
           },
           {
@@ -409,9 +408,9 @@
           },
           {
             "label": "3.7%",
-            "market_prob": 0.007,
+            "market_prob": 0.0065,
             "model_prob": 0.0664,
-            "gap_c": 5.94,
+            "gap_c": 5.99,
             "suspect": false
           },
           {
@@ -468,7 +467,7 @@
         "nowcast_pp": 0.0526314524144134,
         "nowcast_as_of": "2026-12-18 00:00",
         "sigma": 0.16,
-        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.097pp (x1.64). The per-bracket gaps below are mostly this one effect, not 9 separate edges.",
+        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.096pp (x1.67). The per-bracket gaps below are mostly this one effect, not 9 separate edges.",
         "rows": [
           {
             "label": "\u2264-0.5%",
@@ -493,30 +492,30 @@
           },
           {
             "label": "-0.2%",
-            "market_prob": 0.099,
+            "market_prob": 0.0985,
             "model_prob": 0.0734,
-            "gap_c": -2.56,
+            "gap_c": -2.51,
             "suspect": false
           },
           {
             "label": "-0.1%",
-            "market_prob": 0.37,
+            "market_prob": 0.365,
             "model_prob": 0.1579,
-            "gap_c": -21.21,
+            "gap_c": -20.71,
             "suspect": false
           },
           {
             "label": "0.0%",
-            "market_prob": 0.365,
+            "market_prob": 0.38,
             "model_prob": 0.2328,
-            "gap_c": -13.22,
+            "gap_c": -14.72,
             "suspect": false
           },
           {
             "label": "0.1%",
-            "market_prob": 0.0775,
+            "market_prob": 0.0605,
             "model_prob": 0.2352,
-            "gap_c": 15.77,
+            "gap_c": 17.47,
             "suspect": false
           },
           {
