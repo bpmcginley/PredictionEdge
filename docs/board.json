@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21 07:56:26",
-  "generated_at": 1797839786.6202967,
+  "generated": "2026-12-21 17:49:03",
+  "generated_at": 1797875343.8034494,
   "account_size": 100000.0,
   "tickets": [],
   "probe": [],
@@ -16,108 +16,108 @@
     "rejected": {
       "bracket has legs we cannot price (fail closed)": 74,
       "not a ladder: duplicate deadlines left too few rungs": 10,
-      "not a ladder: group labels are not thresholds or deadlines": 82,
-      "not a ladder: fewer than two live, quoted legs": 93,
-      "ladder pair too illiquid to fill": 147,
+      "not a ladder: group labels are not thresholds or deadlines": 84,
+      "not a ladder: fewer than two live, quoted legs": 90,
+      "ladder pair too illiquid to fill": 140,
       "not a ladder: numeric group spans different end dates": 2,
-      "bracket underround smaller than the spread": 1,
       "bracket leg too illiquid to fill": 1,
+      "not a ladder: a live leg carries no group label": 2,
       "ladder inversion smaller than the spread": 2,
-      "bracket overround smaller than the spread": 1,
       "dominance gap smaller than the spread": 1
     },
     "notes": [],
-    "violations": []
+    "violations": [
+      {
+        "family": "bracket",
+        "event_slug": "openai-ipo-closing-market-cap-554",
+        "constraint": "7 mutually exclusive outcomes offer at 0.9600 total, but exactly one of them pays 1.00",
+        "edge_c": 4.0,
+        "actions": [
+          "BUY YES  <500B  @ 0.023",
+          "BUY YES  500\u2013750B  @ 0.039",
+          "BUY YES  750B\u20131T  @ 0.068",
+          "BUY YES  1T\u20131.25T  @ 0.170",
+          "BUY YES  1.25T\u20131.5T  @ 0.180",
+          "BUY YES  1.5T+  @ 0.270",
+          "BUY YES  No IPO by December 31, 2027  @ 0.210"
+        ],
+        "warnings": [
+          "requires filling all 7 legs - confirm the event page lists exactly 7 outcomes before trusting the sum"
+        ],
+        "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-554",
+        "legs": [
+          {
+            "question": "Will OpenAI\u2019s market cap be less than $500B at market close on IPO day by December 31, 2027?",
+            "name": "<500B",
+            "bid": 0.018,
+            "ask": 0.023,
+            "liquidity": 19931.046338004,
+            "end_iso": "2028-01-01T04:59:00Z",
+            "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-554"
+          },
+          {
+            "question": "Will OpenAI\u2019s market cap be between $500B and $750B at market close on IPO day by December 31, 2027?",
+            "name": "500\u2013750B",
+            "bid": 0.022,
+            "ask": 0.039,
+            "liquidity": 25678.581086026,
+            "end_iso": "2028-01-01T04:59:00Z",
+            "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-554"
+          },
+          {
+            "question": "Will OpenAI\u2019s market cap be between $750B and $1T at market close on IPO day by December 31, 2027?",
+            "name": "750B\u20131T",
+            "bid": 0.051,
+            "ask": 0.068,
+            "liquidity": 30831.82301502,
+            "end_iso": "2028-01-01T04:59:00Z",
+            "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-554"
+          },
+          {
+            "question": "Will OpenAI\u2019s market cap be between $1T and $1.25T at market close on IPO day by December 31, 2027?",
+            "name": "1T\u20131.25T",
+            "bid": 0.152,
+            "ask": 0.17,
+            "liquidity": 27782.91259,
+            "end_iso": "2028-01-01T04:59:00Z",
+            "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-554"
+          },
+          {
+            "question": "Will OpenAI\u2019s market cap be between $1.25T and $1.5T at market close on IPO day by December 31, 2027?",
+            "name": "1.25T\u20131.5T",
+            "bid": 0.17,
+            "ask": 0.18,
+            "liquidity": 26076.0833,
+            "end_iso": "2028-01-01T04:59:00Z",
+            "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-554"
+          },
+          {
+            "question": "Will OpenAI\u2019s market cap be $1.5T or greater at market close on IPO day by December 31, 2027?",
+            "name": "1.5T+",
+            "bid": 0.242,
+            "ask": 0.27,
+            "liquidity": 29065.77073,
+            "end_iso": "2028-01-01T04:59:00Z",
+            "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-554"
+          },
+          {
+            "question": "Will OpenAI not IPO by December 31, 2027?",
+            "name": "No IPO by December 31, 2027",
+            "bid": 0.195,
+            "ask": 0.21,
+            "liquidity": 46067.82216744,
+            "end_iso": "2028-01-01T04:59:00Z",
+            "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-554"
+          }
+        ]
+      }
+    ]
   },
   "macro": {
     "ok": true,
     "enabled": true,
     "notes": [],
     "cpi": [
-      {
-        "slug": "core-cpi-yoy-december-2026",
-        "title": "Core CPI YoY - December 2026",
-        "series": "core_cpi",
-        "basis": "yoy",
-        "ref_month": "2026-12",
-        "url": "https://polymarket.com/event/core-cpi-yoy-december-2026",
-        "nowcast_pp": 2.9264595913618,
-        "nowcast_as_of": "2026-12-18 00:00",
-        "sigma": 0.16,
-        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.101pp (x1.58). The per-bracket gaps below are mostly this one effect, not 10 separate edges.",
-        "rows": [
-          {
-            "label": "\u22642.4%",
-            "market_prob": 0.0085,
-            "model_prob": 0.0015,
-            "gap_c": -0.7,
-            "suspect": false
-          },
-          {
-            "label": "2.5%",
-            "market_prob": 0.004,
-            "model_prob": 0.0079,
-            "gap_c": 0.39,
-            "suspect": false
-          },
-          {
-            "label": "2.6%",
-            "market_prob": 0.005,
-            "model_prob": 0.0327,
-            "gap_c": 2.77,
-            "suspect": false
-          },
-          {
-            "label": "2.7%",
-            "market_prob": 0.1105,
-            "model_prob": 0.093,
-            "gap_c": -1.75,
-            "suspect": false
-          },
-          {
-            "label": "2.8%",
-            "market_prob": 0.275,
-            "model_prob": 0.1813,
-            "gap_c": -9.37,
-            "suspect": false
-          },
-          {
-            "label": "2.9%",
-            "market_prob": 0.42,
-            "model_prob": 0.2421,
-            "gap_c": -17.79,
-            "suspect": false
-          },
-          {
-            "label": "3.0%",
-            "market_prob": 0.155,
-            "model_prob": 0.2215,
-            "gap_c": 6.65,
-            "suspect": false
-          },
-          {
-            "label": "3.1%",
-            "market_prob": 0.0115,
-            "model_prob": 0.1388,
-            "gap_c": 12.73,
-            "suspect": false
-          },
-          {
-            "label": "3.2%",
-            "market_prob": 0.0105,
-            "model_prob": 0.0596,
-            "gap_c": 4.91,
-            "suspect": false
-          },
-          {
-            "label": "\u22653.3%",
-            "market_prob": 0.0085,
-            "model_prob": 0.0216,
-            "gap_c": 1.31,
-            "suspect": false
-          }
-        ]
-      },
       {
         "slug": "core-cpi-mom-december-2026",
         "title": "Core CPI MoM - December 2026",
@@ -126,9 +126,9 @@
         "ref_month": "2026-12",
         "url": "https://polymarket.com/event/core-cpi-mom-december-2026",
         "nowcast_pp": 0.240733183865268,
-        "nowcast_as_of": "2026-12-18 00:00",
+        "nowcast_as_of": "2026-12-21 00:00",
         "sigma": 0.16,
-        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.085pp (x1.88). The per-bracket gaps below are mostly this one effect, not 7 separate edges.",
+        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.088pp (x1.83). The per-bracket gaps below are mostly this one effect, not 7 separate edges.",
         "rows": [
           {
             "label": "\u22640.0%",
@@ -160,16 +160,16 @@
           },
           {
             "label": "0.4%",
-            "market_prob": 0.029,
+            "market_prob": 0.0325,
             "model_prob": 0.1519,
-            "gap_c": 12.29,
+            "gap_c": 11.94,
             "suspect": false
           },
           {
             "label": "0.5%",
-            "market_prob": 0.01,
+            "market_prob": 0.014,
             "model_prob": 0.0688,
-            "gap_c": 5.88,
+            "gap_c": 5.48,
             "suspect": false
           },
           {
@@ -182,78 +182,85 @@
         ]
       },
       {
-        "slug": "december-inflation-us-monthly-20270113",
-        "title": "December Inflation US - Monthly",
-        "series": "cpi",
-        "basis": "mom",
+        "slug": "core-cpi-yoy-december-2026",
+        "title": "Core CPI YoY - December 2026",
+        "series": "core_cpi",
+        "basis": "yoy",
         "ref_month": "2026-12",
-        "url": "https://polymarket.com/event/december-inflation-us-monthly-20270113",
-        "nowcast_pp": 0.0526314524144134,
-        "nowcast_as_of": "2026-12-18 00:00",
+        "url": "https://polymarket.com/event/core-cpi-yoy-december-2026",
+        "nowcast_pp": 2.9264595913618,
+        "nowcast_as_of": "2026-12-21 00:00",
         "sigma": 0.16,
-        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.095pp (x1.69). The per-bracket gaps below are mostly this one effect, not 9 separate edges.",
+        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.102pp (x1.56). The per-bracket gaps below are mostly this one effect, not 10 separate edges.",
         "rows": [
           {
-            "label": "\u2264-0.5%",
-            "market_prob": 0.0065,
-            "model_prob": 0.0008,
-            "gap_c": -0.57,
-            "suspect": false
-          },
-          {
-            "label": "-0.4%",
+            "label": "\u22642.4%",
             "market_prob": 0.006,
-            "model_prob": 0.0051,
-            "gap_c": -0.09,
+            "model_prob": 0.0015,
+            "gap_c": -0.45,
             "suspect": false
           },
           {
-            "label": "-0.3%",
+            "label": "2.5%",
+            "market_prob": 0.004,
+            "model_prob": 0.0079,
+            "gap_c": 0.39,
+            "suspect": false
+          },
+          {
+            "label": "2.6%",
+            "market_prob": 0.005,
+            "model_prob": 0.0327,
+            "gap_c": 2.77,
+            "suspect": false
+          },
+          {
+            "label": "2.7%",
+            "market_prob": 0.1115,
+            "model_prob": 0.093,
+            "gap_c": -1.85,
+            "suspect": false
+          },
+          {
+            "label": "2.8%",
+            "market_prob": 0.285,
+            "model_prob": 0.1813,
+            "gap_c": -10.37,
+            "suspect": false
+          },
+          {
+            "label": "2.9%",
+            "market_prob": 0.41,
+            "model_prob": 0.2421,
+            "gap_c": -16.79,
+            "suspect": false
+          },
+          {
+            "label": "3.0%",
+            "market_prob": 0.155,
+            "model_prob": 0.2215,
+            "gap_c": 6.65,
+            "suspect": false
+          },
+          {
+            "label": "3.1%",
+            "market_prob": 0.012,
+            "model_prob": 0.1388,
+            "gap_c": 12.68,
+            "suspect": false
+          },
+          {
+            "label": "3.2%",
             "market_prob": 0.0115,
-            "model_prob": 0.0234,
-            "gap_c": 1.19,
+            "model_prob": 0.0596,
+            "gap_c": 4.81,
             "suspect": false
           },
           {
-            "label": "-0.2%",
-            "market_prob": 0.095,
-            "model_prob": 0.0734,
-            "gap_c": -2.16,
-            "suspect": false
-          },
-          {
-            "label": "-0.1%",
-            "market_prob": 0.315,
-            "model_prob": 0.1579,
-            "gap_c": -15.71,
-            "suspect": false
-          },
-          {
-            "label": "0.0%",
-            "market_prob": 0.405,
-            "model_prob": 0.2328,
-            "gap_c": -17.22,
-            "suspect": false
-          },
-          {
-            "label": "0.1%",
-            "market_prob": 0.0455,
-            "model_prob": 0.2352,
-            "gap_c": 18.97,
-            "suspect": false
-          },
-          {
-            "label": "0.2%",
-            "market_prob": 0.027,
-            "model_prob": 0.1627,
-            "gap_c": 13.57,
-            "suspect": false
-          },
-          {
-            "label": "\u22650.3%",
-            "market_prob": 0.0285,
-            "model_prob": 0.1087,
-            "gap_c": 8.02,
+            "label": "\u22653.3%",
+            "market_prob": 0.0065,
+            "model_prob": 0.0216,
+            "gap_c": 1.51,
             "suspect": false
           }
         ]
@@ -266,7 +273,7 @@
         "ref_month": "2026-12",
         "url": "https://polymarket.com/event/december-inflation-us-annual-20270113",
         "nowcast_pp": 3.43707059988396,
-        "nowcast_as_of": "2026-12-18 00:00",
+        "nowcast_as_of": "2026-12-21 00:00",
         "sigma": 0.16,
         "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.112pp (x1.43). The per-bracket gaps below are mostly this one effect, not 12 separate edges.",
         "rows": [
@@ -279,9 +286,9 @@
           },
           {
             "label": "3.3%",
-            "market_prob": 0.345,
+            "market_prob": 0.355,
             "model_prob": 0.172,
-            "gap_c": -17.3,
+            "gap_c": -18.3,
             "suspect": false
           },
           {
@@ -293,23 +300,23 @@
           },
           {
             "label": "3.5%",
-            "market_prob": 0.085,
+            "market_prob": 0.08,
             "model_prob": 0.2276,
-            "gap_c": 14.26,
+            "gap_c": 14.76,
             "suspect": false
           },
           {
             "label": "3.6%",
-            "market_prob": 0.0265,
+            "market_prob": 0.023,
             "model_prob": 0.1485,
-            "gap_c": 12.2,
+            "gap_c": 12.55,
             "suspect": false
           },
           {
             "label": "3.7%",
-            "market_prob": 0.007,
+            "market_prob": 0.0075,
             "model_prob": 0.0664,
-            "gap_c": 5.94,
+            "gap_c": 5.89,
             "suspect": false
           },
           {
@@ -352,6 +359,83 @@
             "market_prob": 0.0065,
             "model_prob": 0.0,
             "gap_c": -0.65,
+            "suspect": false
+          }
+        ]
+      },
+      {
+        "slug": "december-inflation-us-monthly-20270113",
+        "title": "December Inflation US - Monthly",
+        "series": "cpi",
+        "basis": "mom",
+        "ref_month": "2026-12",
+        "url": "https://polymarket.com/event/december-inflation-us-monthly-20270113",
+        "nowcast_pp": 0.0526314524144134,
+        "nowcast_as_of": "2026-12-21 00:00",
+        "sigma": 0.16,
+        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.095pp (x1.68). The per-bracket gaps below are mostly this one effect, not 9 separate edges.",
+        "rows": [
+          {
+            "label": "\u2264-0.5%",
+            "market_prob": 0.008,
+            "model_prob": 0.0008,
+            "gap_c": -0.72,
+            "suspect": false
+          },
+          {
+            "label": "-0.4%",
+            "market_prob": 0.004,
+            "model_prob": 0.0051,
+            "gap_c": 0.11,
+            "suspect": false
+          },
+          {
+            "label": "-0.3%",
+            "market_prob": 0.0115,
+            "model_prob": 0.0234,
+            "gap_c": 1.19,
+            "suspect": false
+          },
+          {
+            "label": "-0.2%",
+            "market_prob": 0.114,
+            "model_prob": 0.0734,
+            "gap_c": -4.06,
+            "suspect": false
+          },
+          {
+            "label": "-0.1%",
+            "market_prob": 0.295,
+            "model_prob": 0.1579,
+            "gap_c": -13.71,
+            "suspect": false
+          },
+          {
+            "label": "0.0%",
+            "market_prob": 0.42,
+            "model_prob": 0.2328,
+            "gap_c": -18.72,
+            "suspect": false
+          },
+          {
+            "label": "0.1%",
+            "market_prob": 0.057,
+            "model_prob": 0.2352,
+            "gap_c": 17.82,
+            "suspect": false
+          },
+          {
+            "label": "0.2%",
+            "market_prob": 0.025,
+            "model_prob": 0.1627,
+            "gap_c": 13.77,
+            "suspect": false
+          },
+          {
+            "label": "\u22650.3%",
+            "market_prob": 0.032,
+            "model_prob": 0.1087,
+            "gap_c": 7.67,
             "suspect": false
           }
         ]
