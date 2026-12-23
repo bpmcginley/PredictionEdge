@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23 15:07:15",
-  "generated_at": 1798038435.6009483,
+  "generated": "2026-12-23 20:44:26",
+  "generated_at": 1798058666.9068553,
   "account_size": 100000.0,
   "tickets": [],
   "probe": [],
@@ -12,18 +12,17 @@
   "consistency": {
     "ok": true,
     "enabled": true,
-    "events_scanned": 346,
+    "events_scanned": 347,
     "rejected": {
-      "bracket has legs we cannot price (fail closed)": 74,
+      "bracket has legs we cannot price (fail closed)": 73,
       "not a ladder: duplicate deadlines left too few rungs": 10,
       "not a ladder: group labels are not thresholds or deadlines": 87,
-      "not a ladder: fewer than two live, quoted legs": 87,
-      "ladder pair too illiquid to fill": 112,
+      "not a ladder: fewer than two live, quoted legs": 88,
+      "ladder pair too illiquid to fill": 115,
       "not a ladder: numeric group spans different end dates": 2,
-      "ladder inversion smaller than the spread": 3,
-      "bracket underround smaller than the spread": 1,
-      "bracket leg too illiquid to fill": 2,
-      "not a ladder: a live leg carries no group label": 1,
+      "bracket leg too illiquid to fill": 3,
+      "ladder inversion smaller than the spread": 2,
+      "not a ladder: a live leg carries no group label": 3,
       "bracket overround smaller than the spread": 1,
       "dominance gap smaller than the spread": 1
     },
@@ -36,69 +35,6 @@
     "notes": [],
     "cpi": [
       {
-        "slug": "core-cpi-mom-december-2026",
-        "title": "Core CPI MoM - December 2026",
-        "series": "core_cpi",
-        "basis": "mom",
-        "ref_month": "2026-12",
-        "url": "https://polymarket.com/event/core-cpi-mom-december-2026",
-        "nowcast_pp": 0.240733183865268,
-        "nowcast_as_of": "2026-12-23 00:00",
-        "sigma": 0.16,
-        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.084pp (x1.92). The per-bracket gaps below are mostly this one effect, not 7 separate edges.",
-        "rows": [
-          {
-            "label": "\u22640.0%",
-            "market_prob": 0.09,
-            "model_prob": 0.1166,
-            "gap_c": 2.66,
-            "suspect": false
-          },
-          {
-            "label": "0.1%",
-            "market_prob": 0.265,
-            "model_prob": 0.1687,
-            "gap_c": -9.63,
-            "suspect": false
-          },
-          {
-            "label": "0.2%",
-            "market_prob": 0.415,
-            "model_prob": 0.2378,
-            "gap_c": -17.72,
-            "suspect": false
-          },
-          {
-            "label": "0.3%",
-            "market_prob": 0.2,
-            "model_prob": 0.2296,
-            "gap_c": 2.96,
-            "suspect": false
-          },
-          {
-            "label": "0.4%",
-            "market_prob": 0.0225,
-            "model_prob": 0.1519,
-            "gap_c": 12.94,
-            "suspect": false
-          },
-          {
-            "label": "0.5%",
-            "market_prob": 0.009,
-            "model_prob": 0.0688,
-            "gap_c": 5.98,
-            "suspect": false
-          },
-          {
-            "label": "0.6%+",
-            "market_prob": 0.006,
-            "model_prob": 0.0266,
-            "gap_c": 2.06,
-            "suspect": false
-          }
-        ]
-      },
-      {
         "slug": "core-cpi-yoy-december-2026",
         "title": "Core CPI YoY - December 2026",
         "series": "core_cpi",
@@ -108,7 +44,7 @@
         "nowcast_pp": 2.9264595913618,
         "nowcast_as_of": "2026-12-23 00:00",
         "sigma": 0.16,
-        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.118pp (x1.36). The per-bracket gaps below are mostly this one effect, not 10 separate edges.",
+        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.103pp (x1.55). The per-bracket gaps below are mostly this one effect, not 10 separate edges.",
         "rows": [
           {
             "label": "\u22642.4%",
@@ -119,30 +55,30 @@
           },
           {
             "label": "2.5%",
-            "market_prob": 0.004,
+            "market_prob": 0.0045,
             "model_prob": 0.0079,
-            "gap_c": 0.39,
+            "gap_c": 0.34,
             "suspect": false
           },
           {
             "label": "2.6%",
-            "market_prob": 0.0055,
+            "market_prob": 0.006,
             "model_prob": 0.0327,
-            "gap_c": 2.72,
+            "gap_c": 2.67,
             "suspect": false
           },
           {
             "label": "2.7%",
-            "market_prob": 0.0995,
+            "market_prob": 0.097,
             "model_prob": 0.093,
-            "gap_c": -0.65,
+            "gap_c": -0.4,
             "suspect": false
           },
           {
             "label": "2.8%",
-            "market_prob": 0.315,
+            "market_prob": 0.32,
             "model_prob": 0.1813,
-            "gap_c": -13.37,
+            "gap_c": -13.87,
             "suspect": false
           },
           {
@@ -154,30 +90,93 @@
           },
           {
             "label": "3.0%",
-            "market_prob": 0.145,
+            "market_prob": 0.155,
             "model_prob": 0.2215,
-            "gap_c": 7.65,
+            "gap_c": 6.65,
             "suspect": false
           },
           {
             "label": "3.1%",
-            "market_prob": 0.0145,
+            "market_prob": 0.013,
             "model_prob": 0.1388,
-            "gap_c": 12.43,
+            "gap_c": 12.58,
             "suspect": false
           },
           {
             "label": "3.2%",
-            "market_prob": 0.052,
+            "market_prob": 0.0165,
             "model_prob": 0.0596,
-            "gap_c": 0.76,
+            "gap_c": 4.31,
             "suspect": false
           },
           {
             "label": "\u22653.3%",
-            "market_prob": 0.0065,
+            "market_prob": 0.006,
             "model_prob": 0.0216,
-            "gap_c": 1.51,
+            "gap_c": 1.56,
+            "suspect": false
+          }
+        ]
+      },
+      {
+        "slug": "core-cpi-mom-december-2026",
+        "title": "Core CPI MoM - December 2026",
+        "series": "core_cpi",
+        "basis": "mom",
+        "ref_month": "2026-12",
+        "url": "https://polymarket.com/event/core-cpi-mom-december-2026",
+        "nowcast_pp": 0.240733183865268,
+        "nowcast_as_of": "2026-12-23 00:00",
+        "sigma": 0.16,
+        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.083pp (x1.92). The per-bracket gaps below are mostly this one effect, not 7 separate edges.",
+        "rows": [
+          {
+            "label": "\u22640.0%",
+            "market_prob": 0.095,
+            "model_prob": 0.1166,
+            "gap_c": 2.16,
+            "suspect": false
+          },
+          {
+            "label": "0.1%",
+            "market_prob": 0.245,
+            "model_prob": 0.1687,
+            "gap_c": -7.63,
+            "suspect": false
+          },
+          {
+            "label": "0.2%",
+            "market_prob": 0.415,
+            "model_prob": 0.2378,
+            "gap_c": -17.72,
+            "suspect": false
+          },
+          {
+            "label": "0.3%",
+            "market_prob": 0.205,
+            "model_prob": 0.2296,
+            "gap_c": 2.46,
+            "suspect": false
+          },
+          {
+            "label": "0.4%",
+            "market_prob": 0.024,
+            "model_prob": 0.1519,
+            "gap_c": 12.79,
+            "suspect": false
+          },
+          {
+            "label": "0.5%",
+            "market_prob": 0.0085,
+            "model_prob": 0.0688,
+            "gap_c": 6.03,
+            "suspect": false
+          },
+          {
+            "label": "0.6%+",
+            "market_prob": 0.006,
+            "model_prob": 0.0266,
+            "gap_c": 2.06,
             "suspect": false
           }
         ]
@@ -192,13 +191,13 @@
         "nowcast_pp": 3.40492875413099,
         "nowcast_as_of": "2026-12-23 00:00",
         "sigma": 0.16,
-        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.102pp (x1.56). The per-bracket gaps below are mostly this one effect, not 12 separate edges.",
+        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.103pp (x1.55). The per-bracket gaps below are mostly this one effect, not 12 separate edges.",
         "rows": [
           {
             "label": "\u22643.2%",
-            "market_prob": 0.19,
+            "market_prob": 0.205,
             "model_prob": 0.1664,
-            "gap_c": -2.36,
+            "gap_c": -3.86,
             "suspect": false
           },
           {
@@ -210,9 +209,9 @@
           },
           {
             "label": "3.4%",
-            "market_prob": 0.365,
+            "market_prob": 0.355,
             "model_prob": 0.2452,
-            "gap_c": -11.98,
+            "gap_c": -10.98,
             "suspect": false
           },
           {
@@ -224,9 +223,9 @@
           },
           {
             "label": "3.6%",
-            "market_prob": 0.014,
+            "market_prob": 0.0145,
             "model_prob": 0.1195,
-            "gap_c": 10.55,
+            "gap_c": 10.5,
             "suspect": false
           },
           {
@@ -290,20 +289,20 @@
         "nowcast_pp": 0.0216360539986259,
         "nowcast_as_of": "2026-12-23 00:00",
         "sigma": 0.16,
-        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.092pp (x1.74). The per-bracket gaps below are mostly this one effect, not 9 separate edges.",
+        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.093pp (x1.71). The per-bracket gaps below are mostly this one effect, not 9 separate edges.",
         "rows": [
           {
             "label": "\u2264-0.5%",
-            "market_prob": 0.009,
+            "market_prob": 0.0065,
             "model_prob": 0.0016,
-            "gap_c": -0.74,
+            "gap_c": -0.49,
             "suspect": false
           },
           {
             "label": "-0.4%",
-            "market_prob": 0.004,
+            "market_prob": 0.0045,
             "model_prob": 0.0085,
-            "gap_c": 0.45,
+            "gap_c": 0.4,
             "suspect": false
           },
           {
@@ -315,9 +314,9 @@
           },
           {
             "label": "-0.2%",
-            "market_prob": 0.094,
+            "market_prob": 0.102,
             "model_prob": 0.0969,
-            "gap_c": 0.29,
+            "gap_c": -0.51,
             "suspect": false
           },
           {
@@ -329,16 +328,16 @@
           },
           {
             "label": "0.0%",
-            "market_prob": 0.435,
+            "market_prob": 0.425,
             "model_prob": 0.2432,
-            "gap_c": -19.18,
+            "gap_c": -18.18,
             "suspect": false
           },
           {
             "label": "0.1%",
-            "market_prob": 0.0635,
+            "market_prob": 0.066,
             "model_prob": 0.2184,
-            "gap_c": 15.49,
+            "gap_c": 15.24,
             "suspect": false
           },
           {
@@ -350,9 +349,9 @@
           },
           {
             "label": "\u22650.3%",
-            "market_prob": 0.0165,
+            "market_prob": 0.018,
             "model_prob": 0.0768,
-            "gap_c": 6.03,
+            "gap_c": 5.88,
             "suspect": false
           }
         ]
