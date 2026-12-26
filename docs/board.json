@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26 14:03:49",
-  "generated_at": 1798293829.938735,
+  "generated": "2026-12-26 18:54:23",
+  "generated_at": 1798311263.816213,
   "account_size": 100000.0,
   "tickets": [],
   "probe": [],
@@ -18,11 +18,12 @@
       "not a ladder: duplicate deadlines left too few rungs": 10,
       "not a ladder: group labels are not thresholds or deadlines": 91,
       "not a ladder: fewer than two live, quoted legs": 85,
+      "ladder pair too illiquid to fill": 110,
+      "not a ladder: a live leg carries no group label": 3,
       "not a ladder: numeric group spans different end dates": 2,
-      "ladder pair too illiquid to fill": 95,
       "bracket leg too illiquid to fill": 2,
-      "bracket overround smaller than the spread": 1,
       "ladder inversion smaller than the spread": 2,
+      "bracket overround smaller than the spread": 1,
       "dominance gap smaller than the spread": 1
     },
     "notes": [],
@@ -43,7 +44,7 @@
         "nowcast_pp": 2.9264595913618,
         "nowcast_as_of": "2026-12-24 00:00",
         "sigma": 0.16,
-        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.101pp (x1.58). The per-bracket gaps below are mostly this one effect, not 10 separate edges.",
+        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.102pp (x1.57). The per-bracket gaps below are mostly this one effect, not 10 separate edges.",
         "rows": [
           {
             "label": "\u22642.4%",
@@ -54,9 +55,9 @@
           },
           {
             "label": "2.5%",
-            "market_prob": 0.0035,
+            "market_prob": 0.0045,
             "model_prob": 0.0079,
-            "gap_c": 0.44,
+            "gap_c": 0.34,
             "suspect": false
           },
           {
@@ -127,13 +128,13 @@
         "nowcast_pp": 0.240733183865268,
         "nowcast_as_of": "2026-12-24 00:00",
         "sigma": 0.16,
-        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.084pp (x1.91). The per-bracket gaps below are mostly this one effect, not 7 separate edges.",
+        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.083pp (x1.94). The per-bracket gaps below are mostly this one effect, not 7 separate edges.",
         "rows": [
           {
             "label": "\u22640.0%",
-            "market_prob": 0.075,
+            "market_prob": 0.085,
             "model_prob": 0.1166,
-            "gap_c": 4.16,
+            "gap_c": 3.16,
             "suspect": false
           },
           {
@@ -145,9 +146,9 @@
           },
           {
             "label": "0.2%",
-            "market_prob": 0.44,
+            "market_prob": 0.435,
             "model_prob": 0.2378,
-            "gap_c": -20.22,
+            "gap_c": -19.72,
             "suspect": false
           },
           {
@@ -166,16 +167,16 @@
           },
           {
             "label": "0.5%",
-            "market_prob": 0.013,
+            "market_prob": 0.0105,
             "model_prob": 0.0688,
-            "gap_c": 5.58,
+            "gap_c": 5.83,
             "suspect": false
           },
           {
             "label": "0.6%+",
-            "market_prob": 0.006,
+            "market_prob": 0.007,
             "model_prob": 0.0266,
-            "gap_c": 2.06,
+            "gap_c": 1.96,
             "suspect": false
           }
         ]
@@ -190,48 +191,48 @@
         "nowcast_pp": 3.40492875413099,
         "nowcast_as_of": "2026-12-24 00:00",
         "sigma": 0.16,
-        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.112pp (x1.42). The per-bracket gaps below are mostly this one effect, not 12 separate edges.",
+        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.109pp (x1.47). The per-bracket gaps below are mostly this one effect, not 12 separate edges.",
         "rows": [
           {
             "label": "\u22643.2%",
-            "market_prob": 0.185,
+            "market_prob": 0.16,
             "model_prob": 0.1664,
-            "gap_c": -1.86,
+            "gap_c": 0.64,
             "suspect": false
           },
           {
             "label": "3.3%",
-            "market_prob": 0.42,
+            "market_prob": 0.435,
             "model_prob": 0.1992,
-            "gap_c": -22.08,
+            "gap_c": -23.58,
             "suspect": false
           },
           {
             "label": "3.4%",
-            "market_prob": 0.325,
+            "market_prob": 0.32,
             "model_prob": 0.2452,
-            "gap_c": -7.98,
+            "gap_c": -7.48,
             "suspect": false
           },
           {
             "label": "3.5%",
-            "market_prob": 0.0565,
+            "market_prob": 0.0525,
             "model_prob": 0.2068,
-            "gap_c": 15.03,
+            "gap_c": 15.43,
             "suspect": false
           },
           {
             "label": "3.6%",
-            "market_prob": 0.0145,
+            "market_prob": 0.0115,
             "model_prob": 0.1195,
-            "gap_c": 10.5,
+            "gap_c": 10.8,
             "suspect": false
           },
           {
             "label": "3.7%",
-            "market_prob": 0.0125,
+            "market_prob": 0.0075,
             "model_prob": 0.0473,
-            "gap_c": 3.48,
+            "gap_c": 3.98,
             "suspect": false
           },
           {
