@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26 06:45:39",
+  "generated": "2026-12-26 14:03:57",
   "rows": {
     "KXHIGHCHI:2026-08-11": {
       "city": "Chicago Midway, IL",
@@ -2855,6 +2855,8 @@
       "settles_by": "https://forecast.weather.gov/product.php?site=LOT&product=CLI&issuedby=MDW"
     },
     "KXHIGHCHI:2026-12-25": {
+      "bracket_cap": 36,
+      "bracket_floor": 35,
       "city": "Chicago Midway, IL",
       "day": "2026-12-25",
       "event_ticker": "KXHIGHCHI-26DEC25",
@@ -2866,9 +2868,10 @@
       "last_market_mu_f": 36.91,
       "last_market_sigma_f": 1.3,
       "last_seen_at": 1798245543.6789882,
-      "observed_bracket": null,
-      "observed_f": null,
-      "resolved_at": null,
+      "observed_bracket": "35\u00b0 to 36\u00b0",
+      "observed_f": 36.0,
+      "observed_src": "cli",
+      "resolved_at": 1798293837.1902606,
       "series": "KXHIGHCHI",
       "settles_by": "https://forecast.weather.gov/product.php?site=LOT&product=CLI&issuedby=MDW"
     },
@@ -2880,10 +2883,10 @@
       "first_market_mu_f": 45.21,
       "first_market_sigma_f": 1.88,
       "first_seen_at": 1798211688.5511675,
-      "last_forecast_f": 36.0,
-      "last_market_mu_f": 44.71,
-      "last_market_sigma_f": 1.69,
-      "last_seen_at": 1798267537.9744685,
+      "last_forecast_f": 44.0,
+      "last_market_mu_f": 44.57,
+      "last_market_sigma_f": 1.55,
+      "last_seen_at": 1798293836.6888154,
       "observed_bracket": null,
       "observed_f": null,
       "resolved_at": null,
@@ -5744,6 +5747,8 @@
       "settles_by": "https://forecast.weather.gov/product.php?site=BOU&product=CLI&issuedby=DEN"
     },
     "KXHIGHDEN:2026-12-25": {
+      "bracket_cap": 55,
+      "bracket_floor": 54,
       "city": "Denver, CO",
       "day": "2026-12-25",
       "event_ticker": "KXHIGHDEN-26DEC25",
@@ -5755,9 +5760,10 @@
       "last_market_mu_f": 54.47,
       "last_market_sigma_f": 0.65,
       "last_seen_at": 1798267537.9744685,
-      "observed_bracket": null,
-      "observed_f": null,
-      "resolved_at": null,
+      "observed_bracket": "54\u00b0 to 55\u00b0",
+      "observed_f": 54.0,
+      "observed_src": "cli",
+      "resolved_at": 1798293837.1902606,
       "series": "KXHIGHDEN",
       "settles_by": "https://forecast.weather.gov/product.php?site=BOU&product=CLI&issuedby=DEN"
     },
@@ -5769,10 +5775,10 @@
       "first_market_mu_f": 43.79,
       "first_market_sigma_f": 2.01,
       "first_seen_at": 1798211688.5511675,
-      "last_forecast_f": 44.0,
-      "last_market_mu_f": 43.78,
-      "last_market_sigma_f": 1.62,
-      "last_seen_at": 1798267537.9744685,
+      "last_forecast_f": 53.0,
+      "last_market_mu_f": 43.75,
+      "last_market_sigma_f": 1.64,
+      "last_seen_at": 1798293836.6888154,
       "observed_bracket": null,
       "observed_f": null,
       "resolved_at": null,
@@ -8633,6 +8639,8 @@
       "settles_by": "https://forecast.weather.gov/product.php?site=MFL&product=CLI&issuedby=MIA"
     },
     "KXHIGHMIA:2026-12-25": {
+      "bracket_cap": 67,
+      "bracket_floor": null,
       "city": "Miami International Airport",
       "day": "2026-12-25",
       "event_ticker": "KXHIGHMIA-26DEC25",
@@ -8644,9 +8652,10 @@
       "last_market_mu_f": 65.16,
       "last_market_sigma_f": 1.12,
       "last_seen_at": 1798245543.6789882,
-      "observed_bracket": null,
-      "observed_f": null,
-      "resolved_at": null,
+      "observed_bracket": "66\u00b0 or below",
+      "observed_f": 64.0,
+      "observed_src": "cli",
+      "resolved_at": 1798293837.1902606,
       "series": "KXHIGHMIA",
       "settles_by": "https://forecast.weather.gov/product.php?site=MFL&product=CLI&issuedby=MIA"
     },
@@ -8658,10 +8667,10 @@
       "first_market_mu_f": 75.31,
       "first_market_sigma_f": 1.45,
       "first_seen_at": 1798211688.5511675,
-      "last_forecast_f": 63.0,
-      "last_market_mu_f": 75.57,
-      "last_market_sigma_f": 1.28,
-      "last_seen_at": 1798267537.9744685,
+      "last_forecast_f": 75.0,
+      "last_market_mu_f": 75.18,
+      "last_market_sigma_f": 1.5,
+      "last_seen_at": 1798293836.6888154,
       "observed_bracket": null,
       "observed_f": null,
       "resolved_at": null,
@@ -11523,6 +11532,8 @@
       "settles_by": "https://forecast.weather.gov/product.php?site=OKX&product=CLI&issuedby=NYC"
     },
     "KXHIGHNY:2026-12-25": {
+      "bracket_cap": 56,
+      "bracket_floor": 55,
       "city": "Central Park, New York",
       "day": "2026-12-25",
       "event_ticker": "KXHIGHNY-26DEC25",
@@ -11534,9 +11545,10 @@
       "last_market_mu_f": 55.47,
       "last_market_sigma_f": 0.65,
       "last_seen_at": 1798245543.6789882,
-      "observed_bracket": null,
-      "observed_f": null,
-      "resolved_at": null,
+      "observed_bracket": "55\u00b0 to 56\u00b0",
+      "observed_f": 55.0,
+      "observed_src": "cli",
+      "resolved_at": 1798293837.1902606,
       "series": "KXHIGHNY",
       "settles_by": "https://forecast.weather.gov/product.php?site=OKX&product=CLI&issuedby=NYC"
     },
@@ -11548,10 +11560,10 @@
       "first_market_mu_f": 47.59,
       "first_market_sigma_f": 1.58,
       "first_seen_at": 1798211688.5511675,
-      "last_forecast_f": 45.0,
-      "last_market_mu_f": 46.81,
-      "last_market_sigma_f": 1.36,
-      "last_seen_at": 1798267537.9744685,
+      "last_forecast_f": 41.0,
+      "last_market_mu_f": 46.33,
+      "last_market_sigma_f": 1.24,
+      "last_seen_at": 1798293836.6888154,
       "observed_bracket": null,
       "observed_f": null,
       "resolved_at": null,
@@ -11561,32 +11573,32 @@
   },
   "summary": {
     "KXHIGHCHI": {
-      "bias_f": -0.83,
+      "bias_f": -0.82,
       "city": "Chicago Midway, IL",
-      "mae_f": 1.86,
-      "n": 136,
-      "sigma_f": 2.2
+      "mae_f": 1.85,
+      "n": 137,
+      "sigma_f": 2.19
     },
     "KXHIGHDEN": {
-      "bias_f": -0.41,
+      "bias_f": -0.42,
       "city": "Denver, CO",
       "mae_f": 2.06,
-      "n": 136,
-      "sigma_f": 3.13
+      "n": 137,
+      "sigma_f": 3.12
     },
     "KXHIGHMIA": {
-      "bias_f": -0.5,
+      "bias_f": -0.51,
       "city": "Miami International Airport",
       "mae_f": 1.46,
-      "n": 136,
+      "n": 137,
       "sigma_f": 1.75
     },
     "KXHIGHNY": {
-      "bias_f": 0.2,
+      "bias_f": 0.09,
       "city": "Central Park, New York",
-      "mae_f": 1.79,
-      "n": 136,
-      "sigma_f": 2.46
+      "mae_f": 1.88,
+      "n": 137,
+      "sigma_f": 2.77
     }
   }
 }
