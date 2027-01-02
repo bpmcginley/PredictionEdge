@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-02 10:44:30",
-  "generated_at": 1798886670.3655658,
+  "generated": "2027-01-02 17:09:09",
+  "generated_at": 1798909749.6214643,
   "account_size": 100000.0,
   "tickets": [],
   "probe": [],
@@ -12,16 +12,16 @@
   "consistency": {
     "ok": true,
     "enabled": true,
-    "events_scanned": 381,
+    "events_scanned": 382,
     "rejected": {
-      "bracket has legs we cannot price (fail closed)": 97,
-      "not a ladder: group labels are not thresholds or deadlines": 73,
-      "ladder pair too illiquid to fill": 199,
-      "not a ladder: fewer than two live, quoted legs": 61,
+      "bracket has legs we cannot price (fail closed)": 98,
+      "not a ladder: group labels are not thresholds or deadlines": 80,
+      "ladder pair too illiquid to fill": 202,
+      "not a ladder: fewer than two live, quoted legs": 57,
       "bracket leg too illiquid to fill": 5,
-      "not a ladder: duplicate deadlines left too few rungs": 5,
-      "bracket has too many legs to place by hand": 2,
+      "not a ladder: duplicate deadlines left too few rungs": 3,
       "not a ladder: a live leg carries no group label": 3,
+      "bracket has too many legs to place by hand": 2,
       "bracket underround smaller than the spread": 1,
       "not a ladder: numeric group spans different end dates": 1,
       "dominance gap smaller than the spread": 1
@@ -30,45 +30,45 @@
     "violations": [
       {
         "family": "bracket",
-        "event_slug": "p-vs-np-proven-equal-or-unequal-by-end-of-2027",
-        "constraint": "3 mutually exclusive outcomes offer at 0.9610 total, but exactly one of them pays 1.00",
-        "edge_c": 3.9,
+        "event_slug": "lal-lev-val-2027-01-02",
+        "constraint": "3 mutually exclusive outcomes bid 1.0200 total, but exactly one of them pays 1.00",
+        "edge_c": 2.0,
         "actions": [
-          "BUY YES  P \u2260 NP  @ 0.340",
-          "BUY YES  P = NP  @ 0.061",
-          "BUY YES  Not solved by Dec 31, 2027  @ 0.560"
+          "BUY NO   Levante UD  @ 0.980",
+          "BUY NO   Draw (Levante UD vs. Valencia CF)  @ 0.040",
+          "BUY NO   Valencia CF  @ 0.960"
         ],
         "warnings": [
           "requires filling all 3 legs - confirm the event page lists exactly 3 outcomes before trusting the sum"
         ],
-        "url": "https://polymarket.com/event/p-vs-np-proven-equal-or-unequal-by-end-of-2027",
+        "url": "https://polymarket.com/event/lal-lev-val-2027-01-02",
         "legs": [
           {
-            "question": "P vs NP proven unequal by end of 2027?",
-            "name": "P \u2260 NP",
-            "bid": 0.33,
-            "ask": 0.34,
-            "liquidity": 54203.9668,
-            "end_iso": "2028-01-01T04:59:00Z",
-            "url": "https://polymarket.com/event/p-vs-np-proven-equal-or-unequal-by-end-of-2027"
+            "question": "Will Levante UD win on 2027-01-02?",
+            "name": "Levante UD",
+            "bid": 0.02,
+            "ask": 0.03,
+            "liquidity": 148543.7266,
+            "end_iso": "2027-01-02T15:15:00Z",
+            "url": "https://polymarket.com/event/lal-lev-val-2027-01-02"
           },
           {
-            "question": "P vs NP proven equal by end of 2027?",
-            "name": "P = NP",
-            "bid": 0.052,
-            "ask": 0.061,
-            "liquidity": 25460.2382225,
-            "end_iso": "2028-01-01T04:59:00Z",
-            "url": "https://polymarket.com/event/p-vs-np-proven-equal-or-unequal-by-end-of-2027"
+            "question": "Will Levante UD vs. Valencia CF end in a draw?",
+            "name": "Draw (Levante UD vs. Valencia CF)",
+            "bid": 0.96,
+            "ask": 0.97,
+            "liquidity": 59171.55287765,
+            "end_iso": "2027-01-02T15:15:00Z",
+            "url": "https://polymarket.com/event/lal-lev-val-2027-01-02"
           },
           {
-            "question": "P vs NP not solved by end of 2027?",
-            "name": "Not solved by Dec 31, 2027",
-            "bid": 0.55,
-            "ask": 0.56,
-            "liquidity": 75138.13206632,
-            "end_iso": "2028-01-01T04:59:00Z",
-            "url": "https://polymarket.com/event/p-vs-np-proven-equal-or-unequal-by-end-of-2027"
+            "question": "Will Valencia CF win on 2027-01-02?",
+            "name": "Valencia CF",
+            "bid": 0.04,
+            "ask": 0.05,
+            "liquidity": 137936.8215,
+            "end_iso": "2027-01-02T15:15:00Z",
+            "url": "https://polymarket.com/event/lal-lev-val-2027-01-02"
           }
         ]
       }
@@ -89,48 +89,48 @@
         "nowcast_pp": 0.240733183865268,
         "nowcast_as_of": "2026-12-31 00:00",
         "sigma": 0.16,
-        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.080pp (x2.00). The per-bracket gaps below are mostly this one effect, not 7 separate edges.",
+        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.077pp (x2.08). The per-bracket gaps below are mostly this one effect, not 7 separate edges.",
         "rows": [
           {
             "label": "\u22640.0%",
-            "market_prob": 0.065,
+            "market_prob": 0.08,
             "model_prob": 0.1166,
-            "gap_c": 5.16,
+            "gap_c": 3.66,
             "suspect": false
           },
           {
             "label": "0.1%",
-            "market_prob": 0.31,
+            "market_prob": 0.325,
             "model_prob": 0.1687,
-            "gap_c": -14.13,
+            "gap_c": -15.63,
             "suspect": false
           },
           {
             "label": "0.2%",
-            "market_prob": 0.405,
+            "market_prob": 0.425,
             "model_prob": 0.2378,
-            "gap_c": -16.72,
+            "gap_c": -18.72,
             "suspect": false
           },
           {
             "label": "0.3%",
-            "market_prob": 0.185,
+            "market_prob": 0.14,
             "model_prob": 0.2296,
-            "gap_c": 4.46,
+            "gap_c": 8.96,
             "suspect": false
           },
           {
             "label": "0.4%",
-            "market_prob": 0.0155,
+            "market_prob": 0.016,
             "model_prob": 0.1519,
-            "gap_c": 13.64,
+            "gap_c": 13.59,
             "suspect": false
           },
           {
             "label": "0.5%",
-            "market_prob": 0.004,
+            "market_prob": 0.0035,
             "model_prob": 0.0688,
-            "gap_c": 6.48,
+            "gap_c": 6.53,
             "suspect": false
           },
           {
@@ -152,7 +152,7 @@
         "nowcast_pp": 2.9264595913618,
         "nowcast_as_of": "2026-12-31 00:00",
         "sigma": 0.16,
-        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.093pp (x1.73). The per-bracket gaps below are mostly this one effect, not 10 separate edges.",
+        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.092pp (x1.74). The per-bracket gaps below are mostly this one effect, not 10 separate edges.",
         "rows": [
           {
             "label": "\u22642.4%",
@@ -163,9 +163,9 @@
           },
           {
             "label": "2.5%",
-            "market_prob": 0.003,
+            "market_prob": 0.0025,
             "model_prob": 0.0079,
-            "gap_c": 0.49,
+            "gap_c": 0.54,
             "suspect": false
           },
           {
@@ -177,16 +177,16 @@
           },
           {
             "label": "2.7%",
-            "market_prob": 0.115,
+            "market_prob": 0.1155,
             "model_prob": 0.093,
-            "gap_c": -2.2,
+            "gap_c": -2.25,
             "suspect": false
           },
           {
             "label": "2.8%",
-            "market_prob": 0.325,
+            "market_prob": 0.32,
             "model_prob": 0.1813,
-            "gap_c": -14.37,
+            "gap_c": -13.87,
             "suspect": false
           },
           {
@@ -198,9 +198,9 @@
           },
           {
             "label": "3.0%",
-            "market_prob": 0.12,
+            "market_prob": 0.115,
             "model_prob": 0.2215,
-            "gap_c": 10.15,
+            "gap_c": 10.65,
             "suspect": false
           },
           {
@@ -212,9 +212,9 @@
           },
           {
             "label": "3.2%",
-            "market_prob": 0.0055,
+            "market_prob": 0.005,
             "model_prob": 0.0596,
-            "gap_c": 5.41,
+            "gap_c": 5.46,
             "suspect": false
           },
           {
@@ -236,41 +236,41 @@
         "nowcast_pp": 0.0047907287726543,
         "nowcast_as_of": "2026-12-31 00:00",
         "sigma": 0.16,
-        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.097pp (x1.65). The per-bracket gaps below are mostly this one effect, not 9 separate edges.",
+        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.095pp (x1.69). The per-bracket gaps below are mostly this one effect, not 9 separate edges.",
         "rows": [
           {
             "label": "\u2264-0.5%",
-            "market_prob": 0.011,
+            "market_prob": 0.009,
             "model_prob": 0.0022,
-            "gap_c": -0.88,
+            "gap_c": -0.68,
             "suspect": false
           },
           {
             "label": "-0.4%",
-            "market_prob": 0.006,
+            "market_prob": 0.0055,
             "model_prob": 0.0111,
-            "gap_c": 0.51,
+            "gap_c": 0.56,
             "suspect": false
           },
           {
             "label": "-0.3%",
-            "market_prob": 0.0225,
+            "market_prob": 0.016,
             "model_prob": 0.0423,
-            "gap_c": 1.98,
+            "gap_c": 2.63,
             "suspect": false
           },
           {
             "label": "-0.2%",
-            "market_prob": 0.149,
+            "market_prob": 0.143,
             "model_prob": 0.111,
-            "gap_c": -3.8,
+            "gap_c": -3.2,
             "suspect": false
           },
           {
             "label": "-0.1%",
-            "market_prob": 0.34,
+            "market_prob": 0.335,
             "model_prob": 0.1993,
-            "gap_c": -14.07,
+            "gap_c": -13.57,
             "suspect": false
           },
           {
@@ -282,23 +282,23 @@
           },
           {
             "label": "0.1%",
-            "market_prob": 0.068,
+            "market_prob": 0.074,
             "model_prob": 0.2067,
-            "gap_c": 13.87,
+            "gap_c": 13.27,
             "suspect": false
           },
           {
             "label": "0.2%",
-            "market_prob": 0.0115,
+            "market_prob": 0.0085,
             "model_prob": 0.1194,
-            "gap_c": 10.79,
+            "gap_c": 11.09,
             "suspect": false
           },
           {
             "label": "\u22650.3%",
-            "market_prob": 0.0135,
+            "market_prob": 0.008,
             "model_prob": 0.0627,
-            "gap_c": 4.92,
+            "gap_c": 5.47,
             "suspect": false
           }
         ]
@@ -313,48 +313,48 @@
         "nowcast_pp": 3.38746035969999,
         "nowcast_as_of": "2026-12-31 00:00",
         "sigma": 0.16,
-        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.104pp (x1.53). The per-bracket gaps below are mostly this one effect, not 12 separate edges.",
+        "model_sigma_note": "VARIANCE DISAGREEMENT: model sigma 0.160pp vs market-implied 0.102pp (x1.57). The per-bracket gaps below are mostly this one effect, not 12 separate edges.",
         "rows": [
           {
             "label": "\u22643.2%",
-            "market_prob": 0.185,
+            "market_prob": 0.2,
             "model_prob": 0.1951,
-            "gap_c": 1.01,
+            "gap_c": -0.49,
             "suspect": false
           },
           {
             "label": "3.3%",
-            "market_prob": 0.43,
+            "market_prob": 0.42,
             "model_prob": 0.2123,
-            "gap_c": -21.77,
+            "gap_c": -20.77,
             "suspect": false
           },
           {
             "label": "3.4%",
-            "market_prob": 0.295,
+            "market_prob": 0.3,
             "model_prob": 0.2446,
-            "gap_c": -5.04,
+            "gap_c": -5.54,
             "suspect": false
           },
           {
             "label": "3.5%",
-            "market_prob": 0.0475,
+            "market_prob": 0.0495,
             "model_prob": 0.1931,
-            "gap_c": 14.56,
+            "gap_c": 14.36,
             "suspect": false
           },
           {
             "label": "3.6%",
-            "market_prob": 0.014,
+            "market_prob": 0.01,
             "model_prob": 0.1044,
-            "gap_c": 9.04,
+            "gap_c": 9.44,
             "suspect": false
           },
           {
             "label": "3.7%",
-            "market_prob": 0.007,
+            "market_prob": 0.0045,
             "model_prob": 0.0387,
-            "gap_c": 3.17,
+            "gap_c": 3.42,
             "suspect": false
           },
           {
@@ -394,9 +394,9 @@
           },
           {
             "label": "\u22654.3%",
-            "market_prob": 0.003,
+            "market_prob": 0.0025,
             "model_prob": 0.0,
-            "gap_c": -0.3,
+            "gap_c": -0.25,
             "suspect": false
           }
         ]
